@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/ilovelinux/My-C-Career/build",
+  "command": "/usr/bin/clang++ -I/home/ilovelinux/My-C-Career/The-Argus/src -g -std=c++17 -Wall -Wextra -o CMakeFiles/argus_core.dir/src/core/product.cpp.o -c /home/ilovelinux/My-C-Career/The-Argus/src/core/product.cpp",
+  "file": "/home/ilovelinux/My-C-Career/The-Argus/src/core/product.cpp",
+  "output": "/home/ilovelinux/My-C-Career/build/CMakeFiles/argus_core.dir/src/core/product.cpp.o"
+},
+{
+  "directory": "/home/ilovelinux/My-C-Career/build",
+  "command": "/usr/bin/clang++ -I/home/ilovelinux/My-C-Career/The-Argus/src -g -std=c++17 -Wall -Wextra -o CMakeFiles/argus_core.dir/src/core/inventory.cpp.o -c /home/ilovelinux/My-C-Career/The-Argus/src/core/inventory.cpp",
+  "file": "/home/ilovelinux/My-C-Career/The-Argus/src/core/inventory.cpp",
+  "output": "/home/ilovelinux/My-C-Career/build/CMakeFiles/argus_core.dir/src/core/inventory.cpp.o"
+},
+{
+  "directory": "/home/ilovelinux/My-C-Career/build",
+  "command": "/usr/bin/clang++ -I/home/ilovelinux/My-C-Career/The-Argus/src -g -std=c++17 -o CMakeFiles/argus.dir/src/main.cpp.o -c /home/ilovelinux/My-C-Career/The-Argus/src/main.cpp",
+  "file": "/home/ilovelinux/My-C-Career/The-Argus/src/main.cpp",
+  "output": "/home/ilovelinux/My-C-Career/build/CMakeFiles/argus.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/ilovelinux/My-C-Career/build",
+  "command": "/usr/bin/clang++ -I/home/ilovelinux/My-C-Career/The-Argus/src -g -std=c++17 -o CMakeFiles/argus.dir/src/cli/menu.cpp.o -c /home/ilovelinux/My-C-Career/The-Argus/src/cli/menu.cpp",
+  "file": "/home/ilovelinux/My-C-Career/The-Argus/src/cli/menu.cpp",
+  "output": "/home/ilovelinux/My-C-Career/build/CMakeFiles/argus.dir/src/cli/menu.cpp.o"
+}
+]

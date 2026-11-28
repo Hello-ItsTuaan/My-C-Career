@@ -39,8 +39,8 @@ Học **song song**, không học tuần tự từng cái một.
 
 ### Giai đoạn 1: Nền tảng C++ (đang chạy)
 - [x] BroCode đến bài 27 (Return keyword)
-- [ ] Lịch từng tối đã xếp đến bài 47 (Pointers, mục Memory Management), từ 29/9 đến 26/10/2026
-- [ ] Phần còn lại của Memory Management
+- [x] Lịch từng tối đã xếp đến bài 47 (Pointers, mục Memory Management), từ 29/9 đến 26/10/2026
+- [x] Phần còn lại của Memory Management
 - [ ] Object-Oriented Programming
 
 ### Giai đoạn 2: Luyện bài thật

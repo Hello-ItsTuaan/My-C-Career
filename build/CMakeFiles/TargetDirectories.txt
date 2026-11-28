@@ -1,0 +1,4 @@
+/home/ilovelinux/My-C-Career/build/CMakeFiles/argus_core.dir
+/home/ilovelinux/My-C-Career/build/CMakeFiles/argus.dir
+/home/ilovelinux/My-C-Career/build/CMakeFiles/edit_cache.dir
+/home/ilovelinux/My-C-Career/build/CMakeFiles/rebuild_cache.dir
